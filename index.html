@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#370510" />
+    <title>Veilnote · Zcash memo inspector</title>
+    <link rel="icon" href="/assets/mark.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <p id="startup">
+      Start Veilnote from the backend folder with <code>cargo run --locked</code>. Open the local URL it
+      prints to load this interface.
+    </p>
+    <header>
+      <div class="wrap bar">
+        <div class="brand"><img src="/assets/mark.svg" width="39" height="39" alt="" /><span>veil<b>note</b></span></div>
+        <nav><small data-t="workspace"></small>
+          <button data-page="memo" aria-current="page">
+            <i data-icon="scan"></i><span data-t="memoNav">Memo inspector</span>
+          </button>
+          <button data-page="build">
+            <i data-icon="create"></i><span data-t="buildNav">Create request</span>
+          </button>
+          <button data-page="read">
+            <i data-icon="link"></i><span data-t="readNav">Inspect link</span>
+          </button>
+        <button id="guide"><i data-icon="help"></i><span data-t="how"></span></button></nav>
+        <div class="tools">
+          <label class="lang"
+            ><i data-icon="globe"></i
+            ><select id="lang" aria-label="Language / Язык / Тіл">
+              <option value="en">EN / English</option>
+              <option value="ru">RU / Русский</option>
+              <option value="kk">ҚАЗ / Қазақша</option></select
+            ><i data-icon="down"></i
+          ></label>
+          <button id="help" class="plain" aria-label="Help"><i data-icon="help"></i></button>
+        </div>
+      </div>
+    </header>
+    <noscript>Enable JavaScript and open the address printed by the local Rust server.</noscript>
+    <main>
+      <div class="hero wrap">
+        <div class="crumb">VEILNOTE &nbsp;/&nbsp; <b data-t="workspace"></b></div>
+        <div class="intro">
+          <div class="kicker">
+            <span data-t="tag">Zcash privacy tool</span><span id="number"></span>
+          </div>
+          <h1><span id="headline">Check before </span><em id="accent">you send.</em></h1>
+          <p id="lead">
+            Find and remove personal details from your Zcash memo before sharing a payment link.
+          </p>
+        </div>
+      </div>
+      <div class="wrap workspace">
+        <div id="offline" class="alert" role="alert" hidden></div>
+        <section id="memo" class="grid">
+          <article>
+            <div class="row head">
+              <h2><i data-icon="search"></i><label for="text" data-t="memoTitle">Payment memo</label></h2>
+              <button class="soft" id="example">
+                <i data-icon="arrow"></i><span data-t="try">Try example</span>
+              </button>
+            </div>
+            <div class="editor">
+              <textarea
+                id="text"
+                spellcheck="false"
+                autocomplete="off"
+                autocapitalize="off"
+                autocorrect="off"
+                data-ph="hint"
+                placeholder="Type or paste your memo here…"
+              ></textarea>
+              <div class="row editorFoot">
+                <button class="plain" id="clear">
+                  <i data-icon="trash"></i><span data-t="clear">Clear</span>
+                </button>
+                <span class="count" id="count"></span>
+              </div>
+            </div>
+            <div class="row actions">
+              <button id="mask" class="plain">
+                <i data-icon="erase"></i><span data-t="mask">Redact selection</span>
+              </button>
+              <button id="scan" class="primary">
+                <i data-icon="scan"></i><span data-t="scan">Scan memo</span>
+              </button>
+            </div>
+            <p id="memoError" class="alert" role="alert" hidden></p>
+          </article>
+          <article class="report">
+            <div class="row head">
+              <h2><i data-icon="diamond"></i><span data-t="report">Privacy report</span></h2>
+              <span class="badge" id="status"></span>
+            </div>
+            <div id="findings" aria-live="polite"></div>
+          </article>
+        </section>
+        <section id="build" class="grid" hidden>
+          <article>
+            <div class="row head">
+              <h2><i data-icon="create"></i><span data-t="details"></span></h2>
+              <select id="network" aria-label="Network">
+                <option value="testnet">Testnet</option>
+                <option value="mainnet">Mainnet</option>
+              </select>
+            </div>
+            <label for="addr" data-t="recipient"></label>
+            <textarea
+              rows="2"
+              class="mono compact"
+              id="addr"
+              autocomplete="off"
+              spellcheck="false"
+              autocorrect="off"
+              placeholder="utest1…"
+            ></textarea>
+            <div id="addressInfo" aria-live="polite"></div>
+            <label for="amount" id="amountLabel"></label>
+            <input id="amount" autocomplete="off" inputmode="decimal" placeholder="0.001" />
+            <div class="row">
+              <label for="draft" data-t="memoTitle"></label><span class="count" id="draftCount"></span>
+            </div>
+            <textarea
+              id="draft"
+              rows="3"
+              class="compact"
+              autocomplete="off"
+              spellcheck="false"
+              autocorrect="off"
+              data-ph="optional"
+            ></textarea>
+            <p class="small" data-t="beforeBuild"></p>
+            <div class="row actions">
+              <button id="rescan" class="plain">
+                <i data-icon="scan"></i><span data-t="review"></span>
+              </button>
+              <button id="generate" class="primary">
+                <i data-icon="qr"></i><span data-t="create"></span>
+              </button>
+            </div>
+            <p id="buildError" class="alert" role="alert" hidden></p>
+          </article>
+          <article class="report">
+            <div class="row head">
+              <h2><i data-icon="qr"></i><span data-t="linkTitle"></span></h2>
+              <span class="badge">ZIP 321</span>
+            </div>
+            <div id="output" aria-live="polite"></div>
+          </article>
+        </section>
+        <section id="read" class="grid" hidden>
+          <article>
+            <div class="row head">
+              <h2><i data-icon="link"></i><label for="uri" data-t="linkTitle"></label></h2>
+              <button id="exampleLink" class="soft">
+                <i data-icon="arrow"></i><span data-t="try"></span>
+              </button>
+            </div>
+            <textarea
+              id="uri"
+              rows="6"
+              class="mono"
+              autocomplete="off"
+              spellcheck="false"
+              autocapitalize="off"
+              autocorrect="off"
+              placeholder="zcash:…?amount=0.001&amp;memo=…"
+            ></textarea>
+            <div class="row actions">
+              <button id="clearLink" class="plain">
+                <i data-icon="trash"></i><span data-t="clear"></span>
+              </button>
+              <button class="primary" id="inspect">
+                <i data-icon="search"></i><span data-t="readNav"></span>
+              </button>
+            </div>
+            <p id="readError" role="alert" class="alert" hidden></p>
+            <p class="small" data-t="untrusted"></p>
+          </article>
+          <article class="report">
+            <div class="row head">
+              <h2><i data-icon="details"></i><span data-t="decoded"></span></h2>
+              <span class="badge">ZIP 321</span>
+            </div>
+            <div id="payments" aria-live="polite"></div>
+          </article>
+        </section>
+        <div class="under">
+          <div><i data-icon="diamond"></i><span data-t="local"></span></div>
+          <button id="how" class="plain"><span data-t="how"></span><i data-icon="arrow"></i></button>
+        </div>
+      </div>
+    </main>
+    <footer class="wrap row">
+      <span>Veilnote <span class="dot">·</span> <span data-t="tool"></span></span>
+      <button class="plain" id="reset"><i data-icon="reset"></i><span data-t="reset"></span></button>
+    </footer>
+    <dialog id="dialog" aria-labelledby="about">
+      <div class="row head">
+        <h2 id="about" data-t="how"></h2>
+        <button class="plain" id="close" aria-label="Close"><i data-icon="close"></i></button>
+      </div>
+      <div id="explanation"></div>
+    </dialog>
+  </body>
+</html>

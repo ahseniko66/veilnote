@@ -1,0 +1,500 @@
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "ru", "text": "Возврат на карту 4425904758186524, заказ 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "4425904758186524", "start": 17, "end": 33}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "en", "text": "Birthday gift for Trevor Patton, born 27.05.1979. Hope you like it!", "entities": [{"type": "PERSON", "text": "Trevor Patton", "start": 18, "end": 31}, {"type": "DATE_OF_BIRTH", "text": "27.05.1979", "start": 38, "end": 48}]}
+{"lang": "ru", "text": "Оплата от Оксана Тарасовна Журавлева за учебники.", "entities": [{"type": "PERSON", "text": "Оксана Тарасовна Журавлева", "start": 10, "end": 36}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Арман Қайратқызы төлемі оқулықтар үшін.", "entities": [{"type": "PERSON", "text": "Арман Қайратқызы", "start": 0, "end": 16}]}
+{"lang": "en", "text": "Hi Andrew Lewis, it's Mary Davis. New number: 8 707 1986820, email tara_espinoza29@gmail.com.", "entities": [{"type": "PERSON", "text": "Andrew Lewis", "start": 3, "end": 15}, {"type": "PERSON", "text": "Mary Davis", "start": 22, "end": 32}, {"type": "PHONE", "text": "8 707 1986820", "start": 46, "end": 59}, {"type": "EMAIL", "text": "tara_espinoza29@gmail.com", "start": 67, "end": 92}]}
+{"lang": "ru", "text": "Возврат на карту 4480 6236 2045 0395, заказ 4821.", "entities": [{"type": "FINANCIAL", "text": "4480 6236 2045 0395", "start": 17, "end": 36}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Please send the change to t1VnLEQdCfVgMyQQ4xAPP3kcDNzTNK8xeQn 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1VnLEQdCfVgMyQQ4xAPP3kcDNzTNK8xeQn", "start": 26, "end": 61}]}
+{"lang": "ru", "text": "Подарок на день рождения для Евпраксия Кузьминична Мясникова, 02.07.1975 г.р. 🙂", "entities": [{"type": "PERSON", "text": "Евпраксия Кузьминична Мясникова", "start": 29, "end": 60}, {"type": "DATE_OF_BIRTH", "text": "02.07.1975", "start": 62, "end": 72}]}
+{"lang": "kk", "text": "Ақшаны 4230668446833178 картасына қайтар, тапсырыс 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "4230668446833178", "start": 7, "end": 23}]}
+{"lang": "kk", "text": "ЖСН 790226443618, желтоқсан айына жалға төлем.", "entities": [{"type": "ID_NUMBER", "text": "790226443618", "start": 4, "end": 16}]}
+{"lang": "en", "text": "Hi Corey Koch DDS, it's Dave Flores. New number: +7 (707) 358 31 88, email william.kline41@yandex.kz.", "entities": [{"type": "PERSON", "text": "Corey Koch DDS", "start": 3, "end": 17}, {"type": "PERSON", "text": "Dave Flores", "start": 24, "end": 35}, {"type": "PHONE", "text": "+7 (707) 358 31 88", "start": 49, "end": 67}, {"type": "EMAIL", "text": "william.kline41@yandex.kz", "start": 75, "end": 100}]}
+{"lang": "en", "text": "Refund to card KZ816864QEKVY7XZWU2S, order 4821.", "entities": [{"type": "FINANCIAL", "text": "KZ816864QEKVY7XZWU2S", "start": 15, "end": 35}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "kk", "text": "ЖСН 951222449386, желтоқсан айына жалға төлем. 🙂", "entities": [{"type": "ID_NUMBER", "text": "951222449386", "start": 4, "end": 16}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "en", "text": "Refund to card 4459459972104364, order 4821.", "entities": [{"type": "FINANCIAL", "text": "4459459972104364", "start": 15, "end": 31}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Возврат на карту 4458880084688252, заказ 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "4458880084688252", "start": 17, "end": 33}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "kk", "text": "Менің поштам daniyarsarsenbaev35@inbox.ru, чекті сонда жібер. 🙂", "entities": [{"type": "EMAIL", "text": "daniyarsarsenbaev35@inbox.ru", "start": 13, "end": 41}]}
+{"lang": "en", "text": "My email is taylor.graham@inbox.ru, send the receipt there please. 🙂", "entities": [{"type": "EMAIL", "text": "taylor.graham@inbox.ru", "start": 12, "end": 34}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "en", "text": "Hi Jacob Thompson, it's Priscilla Stewart. New number: +77006859501, email erin.rollins@outlook.com. 🙂", "entities": [{"type": "PERSON", "text": "Jacob Thompson", "start": 3, "end": 17}, {"type": "PERSON", "text": "Priscilla Stewart", "start": 24, "end": 41}, {"type": "PHONE", "text": "+77006859501", "start": 55, "end": 67}, {"type": "EMAIL", "text": "erin.rollins@outlook.com", "start": 75, "end": 99}]}
+{"lang": "kk", "text": "Жанар Төлеуова төлемі оқулықтар үшін. 🙂", "entities": [{"type": "PERSON", "text": "Жанар Төлеуова", "start": 0, "end": 14}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "en", "text": "My email is michaelnguyen@yandex.kz, send the receipt there please. 🙂", "entities": [{"type": "EMAIL", "text": "michaelnguyen@yandex.kz", "start": 12, "end": 35}]}
+{"lang": "kk", "text": "Сәлем, мен Нұрсұлтан Жақсыбеков. Жаңа нөмірім +7 700 900 41 04, пошта nursultan_sarsenbaev@inbox.ru.", "entities": [{"type": "PERSON", "text": "Нұрсұлтан Жақсыбеков", "start": 11, "end": 31}, {"type": "PHONE", "text": "+7 700 900 41 04", "start": 46, "end": 62}, {"type": "EMAIL", "text": "nursultan_sarsenbaev@inbox.ru", "start": 70, "end": 99}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "My email is kenneth.saunders95@gmail.com, send the receipt there please.", "entities": [{"type": "EMAIL", "text": "kenneth.saunders95@gmail.com", "start": 12, "end": 40}]}
+{"lang": "en", "text": "Birthday gift for Robert Hodges, born 06.03.1970. Hope you like it!", "entities": [{"type": "PERSON", "text": "Robert Hodges", "start": 18, "end": 31}, {"type": "DATE_OF_BIRTH", "text": "06.03.1970", "start": 38, "end": 48}]}
+{"lang": "en", "text": "Refund to card KZ236187H31N3KWO7W9M, order 4821.", "entities": [{"type": "FINANCIAL", "text": "KZ236187H31N3KWO7W9M", "start": 15, "end": 35}]}
+{"lang": "en", "text": "My email is christopherwallace@mail.ru, send the receipt there please. 🙂", "entities": [{"type": "EMAIL", "text": "christopherwallace@mail.ru", "start": 12, "end": 38}]}
+{"lang": "kk", "text": "Томирис Оспанов төлемі оқулықтар үшін.", "entities": [{"type": "PERSON", "text": "Томирис Оспанов", "start": 0, "end": 15}]}
+{"lang": "kk", "text": "Жанар Мұратқызы төлемі оқулықтар үшін. 🙂", "entities": [{"type": "PERSON", "text": "Жанар Мұратқызы", "start": 0, "end": 15}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Оплата от Артемий Артёмович Лебедев за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Артемий Артёмович Лебедев", "start": 10, "end": 35}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "ru", "text": "ИИН 760411225342, аренда за декабрь.", "entities": [{"type": "ID_NUMBER", "text": "760411225342", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Менің поштам aselakhmetov31@outlook.com, чекті сонда жібер. 🙂", "entities": [{"type": "EMAIL", "text": "aselakhmetov31@outlook.com", "start": 13, "end": 39}]}
+{"lang": "ru", "text": "Возврат на карту 4257 7997 9533 2047, заказ 4821.", "entities": [{"type": "FINANCIAL", "text": "4257 7997 9533 2047", "start": 17, "end": 36}]}
+{"lang": "kk", "text": "Менің поштам nursultan.akhmetov83@outlook.com, чекті сонда жібер.", "entities": [{"type": "EMAIL", "text": "nursultan.akhmetov83@outlook.com", "start": 13, "end": 45}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Сәлемдемені Астана қ., Тәуелсіздік көшесі, 10 үй, 106 пәтер мекенжайына жібер, Бауыржан Ахметов деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Астана қ., Тәуелсіздік көшесі, 10 үй, 106 пәтер", "start": 12, "end": 59}, {"type": "PERSON", "text": "Бауыржан Ахметов", "start": 79, "end": 95}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "Сәлем, мен Мадина Жақсыбеков. Жаңа нөмірім +7 705 229 14 02, пошта nursultan_qayratqyzy@outlook.com.", "entities": [{"type": "PERSON", "text": "Мадина Жақсыбеков", "start": 11, "end": 28}, {"type": "PHONE", "text": "+7 705 229 14 02", "start": 43, "end": 59}, {"type": "EMAIL", "text": "nursultan_qayratqyzy@outlook.com", "start": 67, "end": 99}]}
+{"lang": "ru", "text": "ИИН 910515524488, аренда за декабрь. 🙂", "entities": [{"type": "ID_NUMBER", "text": "910515524488", "start": 4, "end": 16}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Please send the change to t1XsURdprYDQPwELfTRpC1zNXsnLgknjY98", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1XsURdprYDQPwELfTRpC1zNXsnLgknjY98", "start": 26, "end": 61}]}
+{"lang": "ru", "text": "ИИН 890427670783, аренда за декабрь.", "entities": [{"type": "ID_NUMBER", "text": "890427670783", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Түскі асқа рақмет! Бөлісейік десең, 8 747 6987232 нөміріне қоңырау шал. 🙂", "entities": [{"type": "PHONE", "text": "8 747 6987232", "start": 36, "end": 49}]}
+{"lang": "kk", "text": "ЖСН 950723162229, желтоқсан айына жалға төлем. 🙂", "entities": [{"type": "ID_NUMBER", "text": "950723162229", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Ақшаны KZ99169KI3OYME1P5BMP картасына қайтар, тапсырыс 4821.", "entities": [{"type": "FINANCIAL", "text": "KZ99169KI3OYME1P5BMP", "start": 7, "end": 27}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "kk", "text": "Қалған ақшаны u1taha0nf3l5c2nxguyxmcg48960rkyy0zsavxaquk8v8k9f2kavrunjg57sfvjdd8y96em95jtw7ggkhw3lhltyfrhjaxwkvd9uepw4g8zf36k мекенжайына жібер 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u1taha0nf3l5c2nxguyxmcg48960rkyy0zsavxaquk8v8k9f2kavrunjg57sfvjdd8y96em95jtw7ggkhw3lhltyfrhjaxwkvd9uepw4g8zf36k", "start": 14, "end": 125}]}
+{"lang": "en", "text": "Please send the change to t1wunrfx5vTrULtSesc95N47QWGntVyDqmx", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1wunrfx5vTrULtSesc95N47QWGntVyDqmx", "start": 26, "end": 61}]}
+{"lang": "ru", "text": "ИИН 990906059188, аренда за декабрь. 🙂", "entities": [{"type": "ID_NUMBER", "text": "990906059188", "start": 4, "end": 16}]}
+{"lang": "en", "text": "Hi Valerie Pratt, it's Brian Dorsey. New number: 8 (702) 900-51-30, email thomas_mahoney@yandex.kz. 🙂", "entities": [{"type": "PERSON", "text": "Valerie Pratt", "start": 3, "end": 16}, {"type": "PERSON", "text": "Brian Dorsey", "start": 23, "end": 35}, {"type": "PHONE", "text": "8 (702) 900-51-30", "start": 49, "end": 66}, {"type": "EMAIL", "text": "thomas_mahoney@yandex.kz", "start": 74, "end": 98}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Подарок на день рождения для Климент Абрамович Корнилов, 02.07.2001 г.р.", "entities": [{"type": "PERSON", "text": "Климент Абрамович Корнилов", "start": 29, "end": 55}, {"type": "DATE_OF_BIRTH", "text": "02.07.2001", "start": 57, "end": 67}]}
+{"lang": "ru", "text": "Моя почта dmitriev_zosima_efremovich95@gmail.com, пришли чек туда. 🙂", "entities": [{"type": "EMAIL", "text": "dmitriev_zosima_efremovich95@gmail.com", "start": 10, "end": 48}]}
+{"lang": "en", "text": "Please send the change to t148SPTWmm5iZTnxJab2gpfLpm7nYXXsjzG", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t148SPTWmm5iZTnxJab2gpfLpm7nYXXsjzG", "start": 26, "end": 61}]}
+{"lang": "en", "text": "Please send the change to u15skvlccfsk6xf9svcvmuu4k6ska3zd8fpckcm45tnvnl78cdk5fps5cg4wlum5xd9vzn7rndwgam0cgfvh473zpklavpnj0zs4uq7nn5k36ahfwwkhy4dned 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u15skvlccfsk6xf9svcvmuu4k6ska3zd8fpckcm45tnvnl78cdk5fps5cg4wlum5xd9vzn7rndwgam0cgfvh473zpklavpnj0zs4uq7nn5k36ahfwwkhy4dned", "start": 26, "end": 148}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Қалған ақшаны u12n5wje07m9gkjuyya50056w76htmv9g5r74vz57flj65qdwwkjnxktfca6j8llqslpaguh4ctcj943jqh7zl6k0z4z8zxrh5r0pv25e2h6he мекенжайына жібер", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u12n5wje07m9gkjuyya50056w76htmv9g5r74vz57flj65qdwwkjnxktfca6j8llqslpaguh4ctcj943jqh7zl6k0z4z8zxrh5r0pv25e2h6he", "start": 14, "end": 124}]}
+{"lang": "ru", "text": "Моя почта strelkovustinkharlamp_evich@inbox.ru, пришли чек туда.", "entities": [{"type": "EMAIL", "text": "strelkovustinkharlamp_evich@inbox.ru", "start": 10, "end": 46}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "kk", "text": "Сәлемдемені Алматы қ., Республика даңғылы, 92 үй, 153 пәтер мекенжайына жібер, Ернар Бекетова деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Алматы қ., Республика даңғылы, 92 үй, 153 пәтер", "start": 12, "end": 59}, {"type": "PERSON", "text": "Ернар Бекетова", "start": 79, "end": 93}]}
+{"lang": "en", "text": "Thanks for lunch! Call me on 8 701 4895103 if you want to split the bill.", "entities": [{"type": "PHONE", "text": "8 701 4895103", "start": 29, "end": 42}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Hi Brenda Buck, it's Donald Gray. New number: +77016419603, email kelsey.phillips88@outlook.com.", "entities": [{"type": "PERSON", "text": "Brenda Buck", "start": 3, "end": 14}, {"type": "PERSON", "text": "Donald Gray", "start": 21, "end": 32}, {"type": "PHONE", "text": "+77016419603", "start": 46, "end": 58}, {"type": "EMAIL", "text": "kelsey.phillips88@outlook.com", "start": 66, "end": 95}]}
+{"lang": "kk", "text": "Жанар Бекетова төлемі оқулықтар үшін.", "entities": [{"type": "PERSON", "text": "Жанар Бекетова", "start": 0, "end": 14}]}
+{"lang": "kk", "text": "ЖСН 990324300113, желтоқсан айына жалға төлем. 🙂", "entities": [{"type": "ID_NUMBER", "text": "990324300113", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "kk", "text": "Менің поштам asqarakhmetov71@inbox.ru, чекті сонда жібер. 🙂", "entities": [{"type": "EMAIL", "text": "asqarakhmetov71@inbox.ru", "start": 13, "end": 37}]}
+{"lang": "ru", "text": "Оплата от Раиса Ефимовна Кузьмина за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Раиса Ефимовна Кузьмина", "start": 10, "end": 33}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Thanks for lunch! Call me on +77772445299 if you want to split the bill.", "entities": [{"type": "PHONE", "text": "+77772445299", "start": 29, "end": 41}]}
+{"lang": "kk", "text": "Сәлемдемені Алматы қ., Тәуелсіздік көшесі, 105 үй, 87 пәтер мекенжайына жібер, Асқар Оспанов деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Алматы қ., Тәуелсіздік көшесі, 105 үй, 87 пәтер", "start": 12, "end": 59}, {"type": "PERSON", "text": "Асқар Оспанов", "start": 79, "end": 92}]}
+{"lang": "ru", "text": "Оплата от Модест Фомич Панфилов за учебники.", "entities": [{"type": "PERSON", "text": "Модест Фомич Панфилов", "start": 10, "end": 31}]}
+{"lang": "en", "text": "Refund to card 4175122088272078, order 4821.", "entities": [{"type": "FINANCIAL", "text": "4175122088272078", "start": 15, "end": 31}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Refund to card KZ56451D4DNYNID5NKMD, order 4821.", "entities": [{"type": "FINANCIAL", "text": "KZ56451D4DNYNID5NKMD", "start": 15, "end": 35}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "IIN 730910237127, rent for December.", "entities": [{"type": "ID_NUMBER", "text": "730910237127", "start": 4, "end": 16}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "Моя почта svyatoslavadrianovichefremov@outlook.com, пришли чек туда.", "entities": [{"type": "EMAIL", "text": "svyatoslavadrianovichefremov@outlook.com", "start": 10, "end": 50}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "ru", "text": "Привет, это Чернов Онуфрий Владиленович. Новый номер: +7 (777) 637 98 18, почта stepanovanatal_yagennadievna77@gmail.com. 🙂", "entities": [{"type": "PERSON", "text": "Чернов Онуфрий Владиленович", "start": 12, "end": 39}, {"type": "PHONE", "text": "+7 (777) 637 98 18", "start": 54, "end": 72}, {"type": "EMAIL", "text": "stepanovanatal_yagennadievna77@gmail.com", "start": 80, "end": 120}]}
+{"lang": "kk", "text": "Сәлем, мен Әсел Нұрғалиева. Жаңа нөмірім +7 700 414 79 48, пошта daniyarserikuly@gmail.com. 🙂", "entities": [{"type": "PERSON", "text": "Әсел Нұрғалиева", "start": 11, "end": 26}, {"type": "PHONE", "text": "+7 700 414 79 48", "start": 41, "end": 57}, {"type": "EMAIL", "text": "daniyarserikuly@gmail.com", "start": 65, "end": 90}]}
+{"lang": "en", "text": "Birthday gift for Elijah Barker, born 7 September 1995. Hope you like it! 🙂", "entities": [{"type": "PERSON", "text": "Elijah Barker", "start": 18, "end": 31}, {"type": "DATE_OF_BIRTH", "text": "7 September 1995", "start": 38, "end": 54}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Please send the change to zs1jgw4jvz35nxg9prhvhmxeqkjs2x7uxwevkecyems6xr8sl7xa6mvagx70vt2mqshykzzlzzeqtm", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs1jgw4jvz35nxg9prhvhmxeqkjs2x7uxwevkecyems6xr8sl7xa6mvagx70vt2mqshykzzlzzeqtm", "start": 26, "end": 104}]}
+{"lang": "ru", "text": "Моя почта zinaida_matveevna_drozdova@yandex.kz, пришли чек туда. 🙂", "entities": [{"type": "EMAIL", "text": "zinaida_matveevna_drozdova@yandex.kz", "start": 10, "end": 46}]}
+{"lang": "ru", "text": "Привет, это Антонина Захаровна Егорова. Новый номер: 8 705 5826487, почта vitaliy_kharlamp_evich_bobrov@outlook.com. 🙂", "entities": [{"type": "PERSON", "text": "Антонина Захаровна Егорова", "start": 12, "end": 38}, {"type": "PHONE", "text": "8 705 5826487", "start": 53, "end": 66}, {"type": "EMAIL", "text": "vitaliy_kharlamp_evich_bobrov@outlook.com", "start": 74, "end": 115}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "ru", "text": "Привет, это Фока Григорьевич Веселов. Новый номер: +7 (705) 573 13 65, почта avgust_efim_evich_sidorov95@outlook.com.", "entities": [{"type": "PERSON", "text": "Фока Григорьевич Веселов", "start": 12, "end": 36}, {"type": "PHONE", "text": "+7 (705) 573 13 65", "start": 51, "end": 69}, {"type": "EMAIL", "text": "avgust_efim_evich_sidorov95@outlook.com", "start": 77, "end": 116}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "ru", "text": "Привет, это Вера Тимуровна Жданова. Новый номер: 8 747 5811461, почта isaevavasilisaviktorovna88@yandex.kz. 🙂", "entities": [{"type": "PERSON", "text": "Вера Тимуровна Жданова", "start": 12, "end": 34}, {"type": "PHONE", "text": "8 747 5811461", "start": 49, "end": 62}, {"type": "EMAIL", "text": "isaevavasilisaviktorovna88@yandex.kz", "start": 70, "end": 106}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Ақшаны 4565 0126 0931 5472 картасына қайтар, тапсырыс 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "4565 0126 0931 5472", "start": 7, "end": 26}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "kk", "text": "Қалған ақшаны t1KGyacKMkdkVQ1VjGWByAYKRzRJHPDiTFb мекенжайына жібер", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1KGyacKMkdkVQ1VjGWByAYKRzRJHPDiTFb", "start": 14, "end": 49}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "en", "text": "Send the parcel to 6697 Matthew Forks Apt. 260, Paulshire, GU 12346, ask for Daniel Johns.", "entities": [{"type": "ADDRESS", "text": "6697 Matthew Forks Apt. 260, Paulshire, GU 12346", "start": 19, "end": 67}, {"type": "PERSON", "text": "Daniel Johns", "start": 77, "end": 89}]}
+{"lang": "en", "text": "Payment from Benjamin Watts for the textbooks.", "entities": [{"type": "PERSON", "text": "Benjamin Watts", "start": 13, "end": 27}]}
+{"lang": "kk", "text": "Динара Серікұлы үшін туған күн сыйы, туған күні 11.08.1980.", "entities": [{"type": "PERSON", "text": "Динара Серікұлы", "start": 0, "end": 15}, {"type": "DATE_OF_BIRTH", "text": "11.08.1980", "start": 48, "end": 58}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "en", "text": "Thanks for lunch! Call me on +77754535417 if you want to split the bill. 🙂", "entities": [{"type": "PHONE", "text": "+77754535417", "start": 29, "end": 41}]}
+{"lang": "ru", "text": "Моя почта varlaam_gavriilovich_molchanov47@yandex.kz, пришли чек туда.", "entities": [{"type": "EMAIL", "text": "varlaam_gavriilovich_molchanov47@yandex.kz", "start": 10, "end": 52}]}
+{"lang": "kk", "text": "Қалған ақшаны zs1x9306emw4ktrpjzns83nlzq4zrj66xr0e6j99mp4wya87jhghd5c5hesanqnwaadkvkem04nfys мекенжайына жібер", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs1x9306emw4ktrpjzns83nlzq4zrj66xr0e6j99mp4wya87jhghd5c5hesanqnwaadkvkem04nfys", "start": 14, "end": 92}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "kk", "text": "Сәлемдемені Алматы қ., Сәтбаев көшесі, 48 үй, 136 пәтер мекенжайына жібер, Асқар Мұратқызы деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Алматы қ., Сәтбаев көшесі, 48 үй, 136 пәтер", "start": 12, "end": 55}, {"type": "PERSON", "text": "Асқар Мұратқызы", "start": 75, "end": 90}]}
+{"lang": "ru", "text": "Моя почта grigor_evaninel_sergeevna@inbox.ru, пришли чек туда. 🙂", "entities": [{"type": "EMAIL", "text": "grigor_evaninel_sergeevna@inbox.ru", "start": 10, "end": 44}]}
+{"lang": "ru", "text": "Моя почта valer_yan.aver_yanovich.teterin@mail.ru, пришли чек туда.", "entities": [{"type": "EMAIL", "text": "valer_yan.aver_yanovich.teterin@mail.ru", "start": 10, "end": 49}]}
+{"lang": "ru", "text": "Привет, это Нинель Антоновна Белозерова. Новый номер: +7 (700) 212 52 13, почта tat_yana.borisovna.belyakova8@yandex.kz.", "entities": [{"type": "PERSON", "text": "Нинель Антоновна Белозерова", "start": 12, "end": 39}, {"type": "PHONE", "text": "+7 (700) 212 52 13", "start": 54, "end": 72}, {"type": "EMAIL", "text": "tat_yana.borisovna.belyakova8@yandex.kz", "start": 80, "end": 119}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "en", "text": "Please send the change to u1ndeshty75jxc44g2yrkt9jd53yt63j0q6dw2wnhcr68swpamp0c7kkuxcnztn8w6zalpvw8n7pfusrzvl6p9k6zm6f7ldwsnthssn3v2rmgzvltfcks8kl9hedrlssefp", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u1ndeshty75jxc44g2yrkt9jd53yt63j0q6dw2wnhcr68swpamp0c7kkuxcnztn8w6zalpvw8n7pfusrzvl6p9k6zm6f7ldwsnthssn3v2rmgzvltfcks8kl9hedrlssefp", "start": 26, "end": 157}]}
+{"lang": "kk", "text": "Қалған ақшаны u1yhpkhncmjn8sj0qnkydn7w2luj8u8ztv3auweg7kguslwlshcsmc2fka3m7htaj4kkgnsyzs73jsx2uaq5dwjw37rwt5jhkta4y5sze мекенжайына жібер 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u1yhpkhncmjn8sj0qnkydn7w2luj8u8ztv3auweg7kguslwlshcsmc2fka3m7htaj4kkgnsyzs73jsx2uaq5dwjw37rwt5jhkta4y5sze", "start": 14, "end": 119}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Оплата от Юдина Любовь Максимовна за учебники.", "entities": [{"type": "PERSON", "text": "Юдина Любовь Максимовна", "start": 10, "end": 33}]}
+{"lang": "ru", "text": "Возврат на карту 4520766840748858, заказ 4821.", "entities": [{"type": "FINANCIAL", "text": "4520766840748858", "start": 17, "end": 33}]}
+{"lang": "en", "text": "My email is kathleen.martin@mail.ru, send the receipt there please.", "entities": [{"type": "EMAIL", "text": "kathleen.martin@mail.ru", "start": 12, "end": 35}]}
+{"lang": "en", "text": "Refund to card KZ40247DSZBKUWYTJIXW, order 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "KZ40247DSZBKUWYTJIXW", "start": 15, "end": 35}]}
+{"lang": "en", "text": "My email is christopherwallace@mail.ru, send the receipt there please.", "entities": [{"type": "EMAIL", "text": "christopherwallace@mail.ru", "start": 12, "end": 38}]}
+{"lang": "ru", "text": "Сдачу отправь на t1x2oWE6jSecTMANVeJc4dmrhLdS6bVDtkw 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1x2oWE6jSecTMANVeJc4dmrhLdS6bVDtkw", "start": 17, "end": 52}]}
+{"lang": "kk", "text": "Ақшаны 4205 1081 6875 4840 картасына қайтар, тапсырыс 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "4205 1081 6875 4840", "start": 7, "end": 26}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "kk", "text": "Сәлемдемені Алматы қ., Республика даңғылы, 17 үй, 206 пәтер мекенжайына жібер, Данияр Жақсыбеков деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Алматы қ., Республика даңғылы, 17 үй, 206 пәтер", "start": 12, "end": 59}, {"type": "PERSON", "text": "Данияр Жақсыбеков", "start": 79, "end": 96}]}
+{"lang": "ru", "text": "Спасибо за обед! Звони на 8 700 5070161, если надо поделить счёт. 🙂", "entities": [{"type": "PHONE", "text": "8 700 5070161", "start": 26, "end": 39}]}
+{"lang": "en", "text": "Thanks for lunch! Call me on +77020158600 if you want to split the bill.", "entities": [{"type": "PHONE", "text": "+77020158600", "start": 29, "end": 41}]}
+{"lang": "kk", "text": "Сәлемдемені Астана қ., Абай көшесі, 109 үй, 112 пәтер мекенжайына жібер, Мадина Ахметов деп сұра.", "entities": [{"type": "ADDRESS", "text": "Астана қ., Абай көшесі, 109 үй, 112 пәтер", "start": 12, "end": 53}, {"type": "PERSON", "text": "Мадина Ахметов", "start": 73, "end": 87}]}
+{"lang": "ru", "text": "Спасибо за обед! Звони на 8 (702) 473-31-08, если надо поделить счёт.", "entities": [{"type": "PHONE", "text": "8 (702) 473-31-08", "start": 26, "end": 43}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "ru", "text": "Спасибо за обед! Звони на 8 705 2824055, если надо поделить счёт.", "entities": [{"type": "PHONE", "text": "8 705 2824055", "start": 26, "end": 39}]}
+{"lang": "en", "text": "Send the parcel to 001 Collins Dale, South Jesse, NH 95833, ask for Melanie Jones. 🙂", "entities": [{"type": "ADDRESS", "text": "001 Collins Dale, South Jesse, NH 95833", "start": 19, "end": 58}, {"type": "PERSON", "text": "Melanie Jones", "start": 68, "end": 81}]}
+{"lang": "kk", "text": "Сәлем, мен Динара Нұрғалиева. Жаңа нөмірім +7 702 417 93 63, пошта tomiris.nurgalieva3@gmail.com.", "entities": [{"type": "PERSON", "text": "Динара Нұрғалиева", "start": 11, "end": 28}, {"type": "PHONE", "text": "+7 702 417 93 63", "start": 43, "end": 59}, {"type": "EMAIL", "text": "tomiris.nurgalieva3@gmail.com", "start": 67, "end": 96}]}
+{"lang": "en", "text": "IIN 760215130130, rent for December. 🙂", "entities": [{"type": "ID_NUMBER", "text": "760215130130", "start": 4, "end": 16}]}
+{"lang": "ru", "text": "ИИН 961101183542, аренда за декабрь. 🙂", "entities": [{"type": "ID_NUMBER", "text": "961101183542", "start": 4, "end": 16}]}
+{"lang": "ru", "text": "Возврат на карту 4430963655533009, заказ 4821.", "entities": [{"type": "FINANCIAL", "text": "4430963655533009", "start": 17, "end": 33}]}
+{"lang": "en", "text": "Birthday gift for Taylor Kennedy, born 24 December 1983. Hope you like it! 🙂", "entities": [{"type": "PERSON", "text": "Taylor Kennedy", "start": 18, "end": 32}, {"type": "DATE_OF_BIRTH", "text": "24 December 1983", "start": 39, "end": 55}]}
+{"lang": "en", "text": "Thanks for lunch! Call me on +7 (707) 303 74 02 if you want to split the bill.", "entities": [{"type": "PHONE", "text": "+7 (707) 303 74 02", "start": 29, "end": 47}]}
+{"lang": "kk", "text": "Ақшаны KZ72456Z82IUL7MTH7ZJ картасына қайтар, тапсырыс 4821.", "entities": [{"type": "FINANCIAL", "text": "KZ72456Z82IUL7MTH7ZJ", "start": 7, "end": 27}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "ru", "text": "Отправь посылку на г. Шымкент, ул. ш. Дальнее, д. 24, кв. 80, спроси Добромысл Димитриевич Смирнов. 🙂", "entities": [{"type": "ADDRESS", "text": "г. Шымкент, ул. ш. Дальнее, д. 24, кв. 80", "start": 19, "end": 60}, {"type": "PERSON", "text": "Добромысл Димитриевич Смирнов", "start": 69, "end": 98}]}
+{"lang": "en", "text": "My email is kevin.walker15@inbox.ru, send the receipt there please. 🙂", "entities": [{"type": "EMAIL", "text": "kevin.walker15@inbox.ru", "start": 12, "end": 35}]}
+{"lang": "kk", "text": "Қалған ақшаны t1SQS7zLmci66BzAX5gBQUWK2PkEfEpykMm мекенжайына жібер", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1SQS7zLmci66BzAX5gBQUWK2PkEfEpykMm", "start": 14, "end": 49}]}
+{"lang": "kk", "text": "Ақшаны 4570400712522840 картасына қайтар, тапсырыс 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "4570400712522840", "start": 7, "end": 23}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "ru", "text": "Моя почта agaf_yavadimovnasukhanova@gmail.com, пришли чек туда. 🙂", "entities": [{"type": "EMAIL", "text": "agaf_yavadimovnasukhanova@gmail.com", "start": 10, "end": 45}]}
+{"lang": "ru", "text": "Отправь посылку на г. Астана, ул. бул. Олимпийский, д. 91, кв. 154, спроси Селиверст Адамович Цветков.", "entities": [{"type": "ADDRESS", "text": "г. Астана, ул. бул. Олимпийский, д. 91, кв. 154", "start": 19, "end": 66}, {"type": "PERSON", "text": "Селиверст Адамович Цветков", "start": 75, "end": 101}]}
+{"lang": "ru", "text": "Оплата от Петров Лонгин Терентьевич за учебники.", "entities": [{"type": "PERSON", "text": "Петров Лонгин Терентьевич", "start": 10, "end": 35}]}
+{"lang": "en", "text": "Send the parcel to 3369 Ruiz Valley Apt. 731, Bakerstad, WV 49500, ask for Samantha Ellison. 🙂", "entities": [{"type": "ADDRESS", "text": "3369 Ruiz Valley Apt. 731, Bakerstad, WV 49500", "start": 19, "end": 65}, {"type": "PERSON", "text": "Samantha Ellison", "start": 75, "end": 91}]}
+{"lang": "kk", "text": "Сәлемдемені Шымкент қ., Сәтбаев көшесі, 46 үй, 35 пәтер мекенжайына жібер, Бауыржан Бекетова деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Шымкент қ., Сәтбаев көшесі, 46 үй, 35 пәтер", "start": 12, "end": 55}, {"type": "PERSON", "text": "Бауыржан Бекетова", "start": 75, "end": 92}]}
+{"lang": "ru", "text": "Подарок на день рождения для Творимир Тимурович Цветков, 23.07.1972 г.р.", "entities": [{"type": "PERSON", "text": "Творимир Тимурович Цветков", "start": 29, "end": 55}, {"type": "DATE_OF_BIRTH", "text": "23.07.1972", "start": 57, "end": 67}]}
+{"lang": "kk", "text": "Түскі асқа рақмет! Бөлісейік десең, +7 775 730 21 22 нөміріне қоңырау шал. 🙂", "entities": [{"type": "PHONE", "text": "+7 775 730 21 22", "start": 36, "end": 52}]}
+{"lang": "ru", "text": "Привет, это Афанасий Якубович Дементьев. Новый номер: 8 777 8689389, почта polikarp.kharlamovich.egorov@gmail.com. 🙂", "entities": [{"type": "PERSON", "text": "Афанасий Якубович Дементьев", "start": 12, "end": 39}, {"type": "PHONE", "text": "8 777 8689389", "start": 54, "end": 67}, {"type": "EMAIL", "text": "polikarp.kharlamovich.egorov@gmail.com", "start": 75, "end": 113}]}
+{"lang": "kk", "text": "Сәлемдемені Астана қ., Сәтбаев көшесі, 32 үй, 197 пәтер мекенжайына жібер, Жанар Нұрғалиева деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Астана қ., Сәтбаев көшесі, 32 үй, 197 пәтер", "start": 12, "end": 55}, {"type": "PERSON", "text": "Жанар Нұрғалиева", "start": 75, "end": 91}]}
+{"lang": "en", "text": "Birthday gift for Alexis Ward, born 5 January 2001. Hope you like it!", "entities": [{"type": "PERSON", "text": "Alexis Ward", "start": 18, "end": 29}, {"type": "DATE_OF_BIRTH", "text": "5 January 2001", "start": 36, "end": 50}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Payment from Michelle Mullins for the textbooks. 🙂", "entities": [{"type": "PERSON", "text": "Michelle Mullins", "start": 13, "end": 29}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "kk", "text": "Менің поштам nursultan.nurgalieva@mail.ru, чекті сонда жібер. 🙂", "entities": [{"type": "EMAIL", "text": "nursultan.nurgalieva@mail.ru", "start": 13, "end": 41}]}
+{"lang": "kk", "text": "ЖСН 720413600811, желтоқсан айына жалға төлем.", "entities": [{"type": "ID_NUMBER", "text": "720413600811", "start": 4, "end": 16}]}
+{"lang": "ru", "text": "Спасибо за обед! Звони на 8 707 0597687, если надо поделить счёт. 🙂", "entities": [{"type": "PHONE", "text": "8 707 0597687", "start": 26, "end": 39}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "en", "text": "Thanks for lunch! Call me on 8 707 6057699 if you want to split the bill.", "entities": [{"type": "PHONE", "text": "8 707 6057699", "start": 29, "end": 42}]}
+{"lang": "en", "text": "Send the parcel to 82397 Robertson Lakes, Ballardchester, NM 82672, ask for Nathan Dillon.", "entities": [{"type": "ADDRESS", "text": "82397 Robertson Lakes, Ballardchester, NM 82672", "start": 19, "end": 66}, {"type": "PERSON", "text": "Nathan Dillon", "start": 76, "end": 89}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "ru", "text": "Возврат на карту 4291585497830547, заказ 4821.", "entities": [{"type": "FINANCIAL", "text": "4291585497830547", "start": 17, "end": 33}]}
+{"lang": "en", "text": "Send the parcel to 7914 Adam Brooks, Lake Jeffreyfurt, NM 51627, ask for Nicholas Decker. 🙂", "entities": [{"type": "ADDRESS", "text": "7914 Adam Brooks, Lake Jeffreyfurt, NM 51627", "start": 19, "end": 63}, {"type": "PERSON", "text": "Nicholas Decker", "start": 73, "end": 88}]}
+{"lang": "en", "text": "IIN 861125257627, rent for December. 🙂", "entities": [{"type": "ID_NUMBER", "text": "861125257627", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Сәлемдемені Астана қ., Қабанбай батыр даңғылы, 26 үй, 61 пәтер мекенжайына жібер, Динара Нұрғалиева деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Астана қ., Қабанбай батыр даңғылы, 26 үй, 61 пәтер", "start": 12, "end": 62}, {"type": "PERSON", "text": "Динара Нұрғалиева", "start": 82, "end": 99}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "kk", "text": "Түскі асқа рақмет! Бөлісейік десең, +77471566420 нөміріне қоңырау шал.", "entities": [{"type": "PHONE", "text": "+77471566420", "start": 36, "end": 48}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "en", "text": "Payment from Mary Levine for the textbooks.", "entities": [{"type": "PERSON", "text": "Mary Levine", "start": 13, "end": 24}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Payment from Anthony Le for the textbooks.", "entities": [{"type": "PERSON", "text": "Anthony Le", "start": 13, "end": 23}]}
+{"lang": "en", "text": "My email is victoria.bender56@outlook.com, send the receipt there please. 🙂", "entities": [{"type": "EMAIL", "text": "victoria.bender56@outlook.com", "start": 12, "end": 41}]}
+{"lang": "en", "text": "Send the parcel to 09189 Jennings Plaza Suite 086, Gomezbury, MH 54021, ask for Alexandra Hanson. 🙂", "entities": [{"type": "ADDRESS", "text": "09189 Jennings Plaza Suite 086, Gomezbury, MH 54021", "start": 19, "end": 70}, {"type": "PERSON", "text": "Alexandra Hanson", "start": 80, "end": 96}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "ru", "text": "Оплата от Калашникова Прасковья Николаевна за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Калашникова Прасковья Николаевна", "start": 10, "end": 42}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "ru", "text": "Возврат на карту 4414 6251 8930 5275, заказ 4821.", "entities": [{"type": "FINANCIAL", "text": "4414 6251 8930 5275", "start": 17, "end": 36}]}
+{"lang": "kk", "text": "Менің поштам nursultan.beketova@yandex.kz, чекті сонда жібер.", "entities": [{"type": "EMAIL", "text": "nursultan.beketova@yandex.kz", "start": 13, "end": 41}]}
+{"lang": "ru", "text": "Моя почта platon_davydovich_scherbakov15@yandex.kz, пришли чек туда.", "entities": [{"type": "EMAIL", "text": "platon_davydovich_scherbakov15@yandex.kz", "start": 10, "end": 50}]}
+{"lang": "ru", "text": "Сдачу отправь на zs1xcum93z3rutf6v03prtqwmku9tzyuypm39dnypre8mm98pcz0r6dd59yp8qxcf6x5q3c89rmxmj", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs1xcum93z3rutf6v03prtqwmku9tzyuypm39dnypre8mm98pcz0r6dd59yp8qxcf6x5q3c89rmxmj", "start": 17, "end": 95}]}
+{"lang": "ru", "text": "Спасибо за обед! Звони на +7 700 424 71 71, если надо поделить счёт.", "entities": [{"type": "PHONE", "text": "+7 700 424 71 71", "start": 26, "end": 42}]}
+{"lang": "ru", "text": "Моя почта lidiyaromanovnayudina@inbox.ru, пришли чек туда. 🙂", "entities": [{"type": "EMAIL", "text": "lidiyaromanovnayudina@inbox.ru", "start": 10, "end": 40}]}
+{"lang": "ru", "text": "Моя почта mel_nikovamarfasemenovna@yandex.kz, пришли чек туда.", "entities": [{"type": "EMAIL", "text": "mel_nikovamarfasemenovna@yandex.kz", "start": 10, "end": 44}]}
+{"lang": "en", "text": "Payment from Kenneth Greer for the textbooks.", "entities": [{"type": "PERSON", "text": "Kenneth Greer", "start": 13, "end": 26}]}
+{"lang": "kk", "text": "Арман Оспанов төлемі оқулықтар үшін. 🙂", "entities": [{"type": "PERSON", "text": "Арман Оспанов", "start": 0, "end": 13}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "ru", "text": "Подарок на день рождения для Юлиан Елизарович Денисов, 13.05.1984 г.р.", "entities": [{"type": "PERSON", "text": "Юлиан Елизарович Денисов", "start": 29, "end": 53}, {"type": "DATE_OF_BIRTH", "text": "13.05.1984", "start": 55, "end": 65}]}
+{"lang": "ru", "text": "Привет, это Михеев Данила Федосьевич. Новый номер: +7 775 466 73 24, почта dorofeevizotvaler_evich@yandex.kz. 🙂", "entities": [{"type": "PERSON", "text": "Михеев Данила Федосьевич", "start": 12, "end": 36}, {"type": "PHONE", "text": "+7 775 466 73 24", "start": 51, "end": 67}, {"type": "EMAIL", "text": "dorofeevizotvaler_evich@yandex.kz", "start": 75, "end": 108}]}
+{"lang": "ru", "text": "Возврат на карту 4229569922169744, заказ 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "4229569922169744", "start": 17, "end": 33}]}
+{"lang": "en", "text": "Hi Ryan Collins, it's Andrew Rodriguez. New number: 8 707 2366124, email josephcase94@gmail.com. 🙂", "entities": [{"type": "PERSON", "text": "Ryan Collins", "start": 3, "end": 15}, {"type": "PERSON", "text": "Andrew Rodriguez", "start": 22, "end": 38}, {"type": "PHONE", "text": "8 707 2366124", "start": 52, "end": 65}, {"type": "EMAIL", "text": "josephcase94@gmail.com", "start": 73, "end": 95}]}
+{"lang": "en", "text": "IIN 740328419989, rent for December.", "entities": [{"type": "ID_NUMBER", "text": "740328419989", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Қалған ақшаны zs1wjdwdfeew3alhyxjkp5m0ttxsxavv6j3ugnzq6nftc94t7g95a9hyfakyt09xngycelkg7p87wp мекенжайына жібер 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs1wjdwdfeew3alhyxjkp5m0ttxsxavv6j3ugnzq6nftc94t7g95a9hyfakyt09xngycelkg7p87wp", "start": 14, "end": 92}]}
+{"lang": "kk", "text": "Түскі асқа рақмет! Бөлісейік десең, +7 (702) 161 49 78 нөміріне қоңырау шал.", "entities": [{"type": "PHONE", "text": "+7 (702) 161 49 78", "start": 36, "end": 54}]}
+{"lang": "en", "text": "IIN 730405408385, rent for December. 🙂", "entities": [{"type": "ID_NUMBER", "text": "730405408385", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "ИИН 781109000148, аренда за декабрь.", "entities": [{"type": "ID_NUMBER", "text": "781109000148", "start": 4, "end": 16}]}
+{"lang": "ru", "text": "Возврат на карту KZ95099DPZO70JTKYAXG, заказ 4821.", "entities": [{"type": "FINANCIAL", "text": "KZ95099DPZO70JTKYAXG", "start": 17, "end": 37}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "kk", "text": "Жанар Оспанов төлемі оқулықтар үшін. 🙂", "entities": [{"type": "PERSON", "text": "Жанар Оспанов", "start": 0, "end": 13}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "ru", "text": "Подарок на день рождения для Арсений Бориславович Стрелков, 12.01.1971 г.р. 🙂", "entities": [{"type": "PERSON", "text": "Арсений Бориславович Стрелков", "start": 29, "end": 58}, {"type": "DATE_OF_BIRTH", "text": "12.01.1971", "start": 60, "end": 70}]}
+{"lang": "ru", "text": "ИИН 990319116445, аренда за декабрь. 🙂", "entities": [{"type": "ID_NUMBER", "text": "990319116445", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "en", "text": "My email is marciasilva@yandex.kz, send the receipt there please.", "entities": [{"type": "EMAIL", "text": "marciasilva@yandex.kz", "start": 12, "end": 33}]}
+{"lang": "en", "text": "IIN 860127022743, rent for December.", "entities": [{"type": "ID_NUMBER", "text": "860127022743", "start": 4, "end": 16}]}
+{"lang": "ru", "text": "Оплата от Владлен Харламович Беляев за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Владлен Харламович Беляев", "start": 10, "end": 35}]}
+{"lang": "en", "text": "Send the parcel to 9855 Hamilton Locks Apt. 153, Walkerville, OR 78637, ask for Ashley Tucker. 🙂", "entities": [{"type": "ADDRESS", "text": "9855 Hamilton Locks Apt. 153, Walkerville, OR 78637", "start": 19, "end": 70}, {"type": "PERSON", "text": "Ashley Tucker", "start": 80, "end": 93}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Сәлемдемені Шымкент қ., Сәтбаев көшесі, 103 үй, 26 пәтер мекенжайына жібер, Асқар Ахметов деп сұра.", "entities": [{"type": "ADDRESS", "text": "Шымкент қ., Сәтбаев көшесі, 103 үй, 26 пәтер", "start": 12, "end": 56}, {"type": "PERSON", "text": "Асқар Ахметов", "start": 76, "end": 89}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "ИИН 790112110833, аренда за декабрь.", "entities": [{"type": "ID_NUMBER", "text": "790112110833", "start": 4, "end": 16}]}
+{"lang": "ru", "text": "Подарок на день рождения для Михеев Аскольд Викентьевич, 06.10.1997 г.р. 🙂", "entities": [{"type": "PERSON", "text": "Михеев Аскольд Викентьевич", "start": 29, "end": 55}, {"type": "DATE_OF_BIRTH", "text": "06.10.1997", "start": 57, "end": 67}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Thanks for lunch! Call me on +7 700 819 07 93 if you want to split the bill.", "entities": [{"type": "PHONE", "text": "+7 700 819 07 93", "start": 29, "end": 45}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "en", "text": "Send the parcel to 1478 Amy Prairie, East Lisamouth, GU 21336, ask for Caleb Guzman. 🙂", "entities": [{"type": "ADDRESS", "text": "1478 Amy Prairie, East Lisamouth, GU 21336", "start": 19, "end": 61}, {"type": "PERSON", "text": "Caleb Guzman", "start": 71, "end": 83}]}
+{"lang": "ru", "text": "Оплата от Панкратий Феоктистович Максимов за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Панкратий Феоктистович Максимов", "start": 10, "end": 41}]}
+{"lang": "ru", "text": "Подарок на день рождения для Веселова Алла Феликсовна, 25.03.1997 г.р.", "entities": [{"type": "PERSON", "text": "Веселова Алла Феликсовна", "start": 29, "end": 53}, {"type": "DATE_OF_BIRTH", "text": "25.03.1997", "start": 55, "end": 65}]}
+{"lang": "en", "text": "My email is daniel.moran35@mail.ru, send the receipt there please. 🙂", "entities": [{"type": "EMAIL", "text": "daniel.moran35@mail.ru", "start": 12, "end": 34}]}
+{"lang": "en", "text": "Payment from Angela Calhoun for the textbooks. 🙂", "entities": [{"type": "PERSON", "text": "Angela Calhoun", "start": 13, "end": 27}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "ru", "text": "Оплата от Белова София Наумовна за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Белова София Наумовна", "start": 10, "end": 31}]}
+{"lang": "ru", "text": "Возврат на карту KZ24306SXIRATNPQN6XJ, заказ 4821.", "entities": [{"type": "FINANCIAL", "text": "KZ24306SXIRATNPQN6XJ", "start": 17, "end": 37}]}
+{"lang": "en", "text": "Payment from Scott Cherry for the textbooks.", "entities": [{"type": "PERSON", "text": "Scott Cherry", "start": 13, "end": 25}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "ru", "text": "Привет, это Арефий Брониславович Комаров. Новый номер: 8 705 6869977, почта filimon.grigor_evich.safonov66@gmail.com. 🙂", "entities": [{"type": "PERSON", "text": "Арефий Брониславович Комаров", "start": 12, "end": 40}, {"type": "PHONE", "text": "8 705 6869977", "start": 55, "end": 68}, {"type": "EMAIL", "text": "filimon.grigor_evich.safonov66@gmail.com", "start": 76, "end": 116}]}
+{"lang": "en", "text": "Thanks for lunch! Call me on 8 (775) 716-55-74 if you want to split the bill. 🙂", "entities": [{"type": "PHONE", "text": "8 (775) 716-55-74", "start": 29, "end": 46}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "Сдачу отправь на zs15zavh56ulu83c0epterstuxeglekzz0p8rphk7ux2mngj54qrlawwp5l4puelwrdgd8p3puwtht 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs15zavh56ulu83c0epterstuxeglekzz0p8rphk7ux2mngj54qrlawwp5l4puelwrdgd8p3puwtht", "start": 17, "end": 95}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Оплата от Ирина Святославовна Калинина за учебники.", "entities": [{"type": "PERSON", "text": "Ирина Святославовна Калинина", "start": 10, "end": 38}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "ru", "text": "Сдачу отправь на u154u3g6mpfl3jfvyakefk5aynk455khg9dsmn8sh30vet4098t97menma9jzkumqzyvwuwgklrdg6e6ysv3ujhqnewmvdzy2lyshxyn5lfv0v46evmljnnu5e9z", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u154u3g6mpfl3jfvyakefk5aynk455khg9dsmn8sh30vet4098t97menma9jzkumqzyvwuwgklrdg6e6ysv3ujhqnewmvdzy2lyshxyn5lfv0v46evmljnnu5e9z", "start": 17, "end": 141}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "kk", "text": "Менің поштам bauyrzhan_ospanov23@gmail.com, чекті сонда жібер. 🙂", "entities": [{"type": "EMAIL", "text": "bauyrzhan_ospanov23@gmail.com", "start": 13, "end": 42}]}
+{"lang": "en", "text": "Thanks for lunch! Call me on 8 (777) 181-31-44 if you want to split the bill.", "entities": [{"type": "PHONE", "text": "8 (777) 181-31-44", "start": 29, "end": 46}]}
+{"lang": "ru", "text": "Подарок на день рождения для Кудряшов Адриан Еремеевич, 25.05.1968 г.р. 🙂", "entities": [{"type": "PERSON", "text": "Кудряшов Адриан Еремеевич", "start": 29, "end": 54}, {"type": "DATE_OF_BIRTH", "text": "25.05.1968", "start": 56, "end": 66}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Сдачу отправь на t1WyYseXr5C32hKvV62MMzpxqrKEEJQbKvn 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1WyYseXr5C32hKvV62MMzpxqrKEEJQbKvn", "start": 17, "end": 52}]}
+{"lang": "ru", "text": "Сдачу отправь на zs107lng2mhav5sc6cqsd3k5kkzuxjyxrt3hhgyufsmgpdmkhmmzt7cn6cddq5fqrkzaclepjkref3 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs107lng2mhav5sc6cqsd3k5kkzuxjyxrt3hhgyufsmgpdmkhmmzt7cn6cddq5fqrkzaclepjkref3", "start": 17, "end": 95}]}
+{"lang": "kk", "text": "Сәлем, мен Томирис Оспанов. Жаңа нөмірім 8 (747) 840-78-03, пошта asqar_serikuly@mail.ru.", "entities": [{"type": "PERSON", "text": "Томирис Оспанов", "start": 11, "end": 26}, {"type": "PHONE", "text": "8 (747) 840-78-03", "start": 41, "end": 58}, {"type": "EMAIL", "text": "asqar_serikuly@mail.ru", "start": 66, "end": 88}]}
+{"lang": "ru", "text": "Спасибо за обед! Звони на +7 (777) 626 76 91, если надо поделить счёт. 🙂", "entities": [{"type": "PHONE", "text": "+7 (777) 626 76 91", "start": 26, "end": 44}]}
+{"lang": "ru", "text": "Оплата от Любосмысл Ефимович Хохлов за учебники.", "entities": [{"type": "PERSON", "text": "Любосмысл Ефимович Хохлов", "start": 10, "end": 35}]}
+{"lang": "kk", "text": "Ақшаны 4485910160567869 картасына қайтар, тапсырыс 4821.", "entities": [{"type": "FINANCIAL", "text": "4485910160567869", "start": 7, "end": 23}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "Менің поштам zhanar.nurgalieva21@outlook.com, чекті сонда жібер. 🙂", "entities": [{"type": "EMAIL", "text": "zhanar.nurgalieva21@outlook.com", "start": 13, "end": 44}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "ru", "text": "Отправь посылку на г. Караганда, ул. ш. Мая 1, д. 76, кв. 210, спроси Модест Валентинович Филиппов.", "entities": [{"type": "ADDRESS", "text": "г. Караганда, ул. ш. Мая 1, д. 76, кв. 210", "start": 19, "end": 61}, {"type": "PERSON", "text": "Модест Валентинович Филиппов", "start": 70, "end": 98}]}
+{"lang": "ru", "text": "Подарок на день рождения для Овчинникова Кира Константиновна, 25.12.2001 г.р. 🙂", "entities": [{"type": "PERSON", "text": "Овчинникова Кира Константиновна", "start": 29, "end": 60}, {"type": "DATE_OF_BIRTH", "text": "25.12.2001", "start": 62, "end": 72}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "kk", "text": "Түскі асқа рақмет! Бөлісейік десең, +77072734871 нөміріне қоңырау шал. 🙂", "entities": [{"type": "PHONE", "text": "+77072734871", "start": 36, "end": 48}]}
+{"lang": "kk", "text": "Түскі асқа рақмет! Бөлісейік десең, +7 (700) 462 26 37 нөміріне қоңырау шал.", "entities": [{"type": "PHONE", "text": "+7 (700) 462 26 37", "start": 36, "end": 54}]}
+{"lang": "ru", "text": "Отправь посылку на г. Шымкент, ул. пер. Слободской, д. 56, кв. 111, спроси тов. Сидорова Эмилия Григорьевна. 🙂", "entities": [{"type": "ADDRESS", "text": "г. Шымкент, ул. пер. Слободской, д. 56, кв. 111", "start": 19, "end": 66}, {"type": "PERSON", "text": "тов. Сидорова Эмилия Григорьевна", "start": 75, "end": 107}]}
+{"lang": "ru", "text": "Отправь посылку на г. Караганда, ул. алл. Раздольная, д. 84, кв. 112, спроси Тамара Андреевна Федорова.", "entities": [{"type": "ADDRESS", "text": "г. Караганда, ул. алл. Раздольная, д. 84, кв. 112", "start": 19, "end": 68}, {"type": "PERSON", "text": "Тамара Андреевна Федорова", "start": 77, "end": 102}]}
+{"lang": "kk", "text": "Қалған ақшаны zs10gee6jzqrwnfwjqenuj48zwhwf4f73nxj4wruhn3rcrtrpsz88phc790c45v3xszdptsm7r6ad9 мекенжайына жібер 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs10gee6jzqrwnfwjqenuj48zwhwf4f73nxj4wruhn3rcrtrpsz88phc790c45v3xszdptsm7r6ad9", "start": 14, "end": 92}]}
+{"lang": "en", "text": "Hi Nicole Diaz, it's Abigail Bradford. New number: +77473463185, email yvonne_roman90@outlook.com.", "entities": [{"type": "PERSON", "text": "Nicole Diaz", "start": 3, "end": 14}, {"type": "PERSON", "text": "Abigail Bradford", "start": 21, "end": 37}, {"type": "PHONE", "text": "+77473463185", "start": 51, "end": 63}, {"type": "EMAIL", "text": "yvonne_roman90@outlook.com", "start": 71, "end": 97}]}
+{"lang": "kk", "text": "Қалған ақшаны t1ZCkSzkAyxGQMdoe42h9FbFyGPw15b2yhU мекенжайына жібер", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1ZCkSzkAyxGQMdoe42h9FbFyGPw15b2yhU", "start": 14, "end": 49}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "ru", "text": "Моя почта demid.iosipovich.osipov@mail.ru, пришли чек туда. 🙂", "entities": [{"type": "EMAIL", "text": "demid.iosipovich.osipov@mail.ru", "start": 10, "end": 41}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Сдачу отправь на zs143u2j0jrwmwg883jyz5ttesffqcu0hevrxerpz75yjnggdfrde4dwj2keee2f3xqvltf7hayexd", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs143u2j0jrwmwg883jyz5ttesffqcu0hevrxerpz75yjnggdfrde4dwj2keee2f3xqvltf7hayexd", "start": 17, "end": 95}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "en", "text": "Thanks for lunch! Call me on +77470724353 if you want to split the bill.", "entities": [{"type": "PHONE", "text": "+77470724353", "start": 29, "end": 41}]}
+{"lang": "en", "text": "Payment from Jose Holder for the textbooks.", "entities": [{"type": "PERSON", "text": "Jose Holder", "start": 13, "end": 24}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "Данияр Төлеуова төлемі оқулықтар үшін. 🙂", "entities": [{"type": "PERSON", "text": "Данияр Төлеуова", "start": 0, "end": 15}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "ИИН 750703001730, аренда за декабрь. 🙂", "entities": [{"type": "ID_NUMBER", "text": "750703001730", "start": 4, "end": 16}]}
+{"lang": "en", "text": "Payment from Sarah James for the textbooks. 🙂", "entities": [{"type": "PERSON", "text": "Sarah James", "start": 13, "end": 24}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "kk", "text": "Сәлем, мен Бауыржан Бекетова. Жаңа нөмірім 8 777 1903827, пошта tomiris_qayratqyzy67@inbox.ru.", "entities": [{"type": "PERSON", "text": "Бауыржан Бекетова", "start": 11, "end": 28}, {"type": "PHONE", "text": "8 777 1903827", "start": 43, "end": 56}, {"type": "EMAIL", "text": "tomiris_qayratqyzy67@inbox.ru", "start": 64, "end": 93}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "en", "text": "My email is andre.harris22@outlook.com, send the receipt there please.", "entities": [{"type": "EMAIL", "text": "andre.harris22@outlook.com", "start": 12, "end": 38}]}
+{"lang": "ru", "text": "Сдачу отправь на zs1qkvkf8fq8a6uvxm3498g4upwyu8ghhcttqmdwg202m0rhvhwl7zf3ceaf0deqt5skrx0zgyaadn 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs1qkvkf8fq8a6uvxm3498g4upwyu8ghhcttqmdwg202m0rhvhwl7zf3ceaf0deqt5skrx0zgyaadn", "start": 17, "end": 95}]}
+{"lang": "kk", "text": "Менің поштам asqar.nurgalieva67@inbox.ru, чекті сонда жібер.", "entities": [{"type": "EMAIL", "text": "asqar.nurgalieva67@inbox.ru", "start": 13, "end": 40}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "ru", "text": "Привет, это Мстислав Ермилович Маслов. Новый номер: +77055657158, почта vlasovaraisanikiforovna49@yandex.kz.", "entities": [{"type": "PERSON", "text": "Мстислав Ермилович Маслов", "start": 12, "end": 37}, {"type": "PHONE", "text": "+77055657158", "start": 52, "end": 64}, {"type": "EMAIL", "text": "vlasovaraisanikiforovna49@yandex.kz", "start": 72, "end": 107}]}
+{"lang": "en", "text": "My email is roy.patterson83@gmail.com, send the receipt there please.", "entities": [{"type": "EMAIL", "text": "roy.patterson83@gmail.com", "start": 12, "end": 37}]}
+{"lang": "kk", "text": "Сәлем, мен Нұрсұлтан Нұрғалиева. Жаңа нөмірім +7 (701) 724 92 05, пошта asel_muratqyzy57@inbox.ru.", "entities": [{"type": "PERSON", "text": "Нұрсұлтан Нұрғалиева", "start": 11, "end": 31}, {"type": "PHONE", "text": "+7 (701) 724 92 05", "start": 46, "end": 64}, {"type": "EMAIL", "text": "asel_muratqyzy57@inbox.ru", "start": 72, "end": 97}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Менің поштам ernar_zhaqsybekov@gmail.com, чекті сонда жібер. 🙂", "entities": [{"type": "EMAIL", "text": "ernar_zhaqsybekov@gmail.com", "start": 13, "end": 40}]}
+{"lang": "kk", "text": "Нұрсұлтан Серікұлы төлемі оқулықтар үшін. 🙂", "entities": [{"type": "PERSON", "text": "Нұрсұлтан Серікұлы", "start": 0, "end": 18}]}
+{"lang": "en", "text": "IIN 770119375005, rent for December.", "entities": [{"type": "ID_NUMBER", "text": "770119375005", "start": 4, "end": 16}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "ЖСН 970613077586, желтоқсан айына жалға төлем. 🙂", "entities": [{"type": "ID_NUMBER", "text": "970613077586", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Сәлемдемені Шымкент қ., Сәтбаев көшесі, 67 үй, 152 пәтер мекенжайына жібер, Данияр Мұратқызы деп сұра.", "entities": [{"type": "ADDRESS", "text": "Шымкент қ., Сәтбаев көшесі, 67 үй, 152 пәтер", "start": 12, "end": 56}, {"type": "PERSON", "text": "Данияр Мұратқызы", "start": 76, "end": 92}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "Жанар Жақсыбеков үшін туған күн сыйы, туған күні 26.11.1988.", "entities": [{"type": "PERSON", "text": "Жанар Жақсыбеков", "start": 0, "end": 16}, {"type": "DATE_OF_BIRTH", "text": "26.11.1988", "start": 49, "end": 59}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "kk", "text": "Түскі асқа рақмет! Бөлісейік десең, +7 707 496 72 83 нөміріне қоңырау шал.", "entities": [{"type": "PHONE", "text": "+7 707 496 72 83", "start": 36, "end": 52}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "ru", "text": "Отправь посылку на г. Шымкент, ул. ш. Высоцкого, д. 75, кв. 228, спроси Леонтий Исидорович Лаврентьев.", "entities": [{"type": "ADDRESS", "text": "г. Шымкент, ул. ш. Высоцкого, д. 75, кв. 228", "start": 19, "end": 63}, {"type": "PERSON", "text": "Леонтий Исидорович Лаврентьев", "start": 72, "end": 101}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Сдачу отправь на t1tYQskTmd1odtpW7EuyfB9MhhS8XiAq4zc", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1tYQskTmd1odtpW7EuyfB9MhhS8XiAq4zc", "start": 17, "end": 52}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Сәлемдемені Шымкент қ., Сәтбаев көшесі, 98 үй, 61 пәтер мекенжайына жібер, Ернар Жақсыбеков деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Шымкент қ., Сәтбаев көшесі, 98 үй, 61 пәтер", "start": 12, "end": 55}, {"type": "PERSON", "text": "Ернар Жақсыбеков", "start": 75, "end": 91}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "en", "text": "Payment from Michael Luna for the textbooks.", "entities": [{"type": "PERSON", "text": "Michael Luna", "start": 13, "end": 25}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "kk", "text": "Сәлем, мен Бауыржан Сәрсенбаев. Жаңа нөмірім 8 (700) 835-59-66, пошта daniyarserikuly@mail.ru.", "entities": [{"type": "PERSON", "text": "Бауыржан Сәрсенбаев", "start": 11, "end": 30}, {"type": "PHONE", "text": "8 (700) 835-59-66", "start": 45, "end": 62}, {"type": "EMAIL", "text": "daniyarserikuly@mail.ru", "start": 70, "end": 93}]}
+{"lang": "kk", "text": "Ақшаны 4524000717360548 картасына қайтар, тапсырыс 4821.", "entities": [{"type": "FINANCIAL", "text": "4524000717360548", "start": 7, "end": 23}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "Менің поштам asel.akhmetov99@inbox.ru, чекті сонда жібер.", "entities": [{"type": "EMAIL", "text": "asel.akhmetov99@inbox.ru", "start": 13, "end": 37}]}
+{"lang": "en", "text": "Please send the change to t1w1KEc5UaEMYNkdoyYu7YuSvru57Pg4FXv 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t1w1KEc5UaEMYNkdoyYu7YuSvru57Pg4FXv", "start": 26, "end": 61}]}
+{"lang": "kk", "text": "Динара Бекетова үшін туған күн сыйы, туған күні 13.01.1966.", "entities": [{"type": "PERSON", "text": "Динара Бекетова", "start": 0, "end": 15}, {"type": "DATE_OF_BIRTH", "text": "13.01.1966", "start": 48, "end": 58}]}
+{"lang": "ru", "text": "Возврат на карту KZ131617SOJQ4KULOEJD, заказ 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "KZ131617SOJQ4KULOEJD", "start": 17, "end": 37}]}
+{"lang": "en", "text": "Payment from Jessica White for the textbooks.", "entities": [{"type": "PERSON", "text": "Jessica White", "start": 13, "end": 26}]}
+{"lang": "ru", "text": "Возврат на карту KZ199010VR6LS3CE4MAS, заказ 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "KZ199010VR6LS3CE4MAS", "start": 17, "end": 37}]}
+{"lang": "kk", "text": "Арман Ахметов төлемі оқулықтар үшін. 🙂", "entities": [{"type": "PERSON", "text": "Арман Ахметов", "start": 0, "end": 13}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "Привет, это Потап Матвеевич Устинов. Новый номер: 8 (705) 926-59-99, почта kondrat_ev_zosima_trofimovich@yandex.kz. 🙂", "entities": [{"type": "PERSON", "text": "Потап Матвеевич Устинов", "start": 12, "end": 35}, {"type": "PHONE", "text": "8 (705) 926-59-99", "start": 50, "end": 67}, {"type": "EMAIL", "text": "kondrat_ev_zosima_trofimovich@yandex.kz", "start": 75, "end": 114}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "ru", "text": "Отправь посылку на г. Шымкент, ул. наб. Слободская, д. 69, кв. 201, спроси Комаров Роман Федосеевич. 🙂", "entities": [{"type": "ADDRESS", "text": "г. Шымкент, ул. наб. Слободская, д. 69, кв. 201", "start": 19, "end": 66}, {"type": "PERSON", "text": "Комаров Роман Федосеевич", "start": 75, "end": 99}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "kk", "text": "Арман Серікұлы үшін туған күн сыйы, туған күні 12.01.1998. 🙂", "entities": [{"type": "PERSON", "text": "Арман Серікұлы", "start": 0, "end": 14}, {"type": "DATE_OF_BIRTH", "text": "12.01.1998", "start": 47, "end": 57}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Birthday gift for Erika Johnson, born 26 July 1994. Hope you like it! 🙂", "entities": [{"type": "PERSON", "text": "Erika Johnson", "start": 18, "end": 31}, {"type": "DATE_OF_BIRTH", "text": "26 July 1994", "start": 38, "end": 50}]}
+{"lang": "kk", "text": "Қалған ақшаны t19fT4cw6UiQZDz9LCFYVW6usw4BoqZfTJx мекенжайына жібер", "entities": [{"type": "CRYPTO_ADDRESS", "text": "t19fT4cw6UiQZDz9LCFYVW6usw4BoqZfTJx", "start": 14, "end": 49}]}
+{"lang": "ru", "text": "Оплата от Селезнева Анна Ефимовна за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Селезнева Анна Ефимовна", "start": 10, "end": 33}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "ru", "text": "Отправь посылку на г. Шымкент, ул. пр. Лунный, д. 100, кв. 197, спроси Павлов Мокей Александрович. 🙂", "entities": [{"type": "ADDRESS", "text": "г. Шымкент, ул. пр. Лунный, д. 100, кв. 197", "start": 19, "end": 62}, {"type": "PERSON", "text": "Павлов Мокей Александрович", "start": 71, "end": 97}]}
+{"lang": "en", "text": "Payment from Sharon Woods for the textbooks. 🙂", "entities": [{"type": "PERSON", "text": "Sharon Woods", "start": 13, "end": 25}]}
+{"lang": "en", "text": "My email is elizabeth.harris51@yandex.kz, send the receipt there please. 🙂", "entities": [{"type": "EMAIL", "text": "elizabeth.harris51@yandex.kz", "start": 12, "end": 40}]}
+{"lang": "ru", "text": "Оплата от Варвара Эдуардовна Лебедева за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Варвара Эдуардовна Лебедева", "start": 10, "end": 37}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "kk", "text": "Томирис Сәрсенбаев үшін туған күн сыйы, туған күні 03.08.2005.", "entities": [{"type": "PERSON", "text": "Томирис Сәрсенбаев", "start": 0, "end": 18}, {"type": "DATE_OF_BIRTH", "text": "03.08.2005", "start": 51, "end": 61}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Привет, это Сафонова Пелагея Тимуровна. Новый номер: +7 775 253 77 63, почта vlasov_german_fomich59@mail.ru. 🙂", "entities": [{"type": "PERSON", "text": "Сафонова Пелагея Тимуровна", "start": 12, "end": 38}, {"type": "PHONE", "text": "+7 775 253 77 63", "start": 53, "end": 69}, {"type": "EMAIL", "text": "vlasov_german_fomich59@mail.ru", "start": 77, "end": 107}]}
+{"lang": "kk", "text": "Томирис Нұрғалиева үшін туған күн сыйы, туған күні 22.01.1991. 🙂", "entities": [{"type": "PERSON", "text": "Томирис Нұрғалиева", "start": 0, "end": 18}, {"type": "DATE_OF_BIRTH", "text": "22.01.1991", "start": 51, "end": 61}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Birthday gift for Bruce Hopkins, born 10.10.1994. Hope you like it! 🙂", "entities": [{"type": "PERSON", "text": "Bruce Hopkins", "start": 18, "end": 31}, {"type": "DATE_OF_BIRTH", "text": "10.10.1994", "start": 38, "end": 48}]}
+{"lang": "kk", "text": "Айгерім Төлеуова үшін туған күн сыйы, туған күні 18.02.1994.", "entities": [{"type": "PERSON", "text": "Айгерім Төлеуова", "start": 0, "end": 16}, {"type": "DATE_OF_BIRTH", "text": "18.02.1994", "start": 49, "end": 59}]}
+{"lang": "ru", "text": "Возврат на карту KZ85444ZX1V1X53S7V27, заказ 4821.", "entities": [{"type": "FINANCIAL", "text": "KZ85444ZX1V1X53S7V27", "start": 17, "end": 37}]}
+{"lang": "ru", "text": "Оплата от Нифонт Владиславович Пономарев за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Нифонт Владиславович Пономарев", "start": 10, "end": 40}]}
+{"lang": "en", "text": "IIN 970624654292, rent for December. 🙂", "entities": [{"type": "ID_NUMBER", "text": "970624654292", "start": 4, "end": 16}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "My email is paul_parks@outlook.com, send the receipt there please. 🙂", "entities": [{"type": "EMAIL", "text": "paul_parks@outlook.com", "start": 12, "end": 34}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "Оплата от Сидор Марсович Селезнев за учебники. 🙂", "entities": [{"type": "PERSON", "text": "Сидор Марсович Селезнев", "start": 10, "end": 33}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Қалған ақшаны zs1yhar0pytmdwy7fe6zqkv878nawaa24n2fhkp0utlf84evurgsn8rh9438nte4hv7un7787qns20 мекенжайына жібер 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs1yhar0pytmdwy7fe6zqkv878nawaa24n2fhkp0utlf84evurgsn8rh9438nte4hv7un7787qns20", "start": 14, "end": 92}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Сдачу отправь на u15un4777s7vc3e7w8etjnmlzqfcrxhxfuyfm46purvwkh4209ll2c84rlsaz6dpvkfwfhlf0j3ttpfp9st666mzusemkrwe30z8p9eh04m7xmxju5dpqlq7nn 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u15un4777s7vc3e7w8etjnmlzqfcrxhxfuyfm46purvwkh4209ll2c84rlsaz6dpvkfwfhlf0j3ttpfp9st666mzusemkrwe30z8p9eh04m7xmxju5dpqlq7nn", "start": 17, "end": 139}]}
+{"lang": "ru", "text": "Сдачу отправь на u17sf73k4dp4x03mffw5x9yy6h8k7zuvaft7jfpc2rtgmsp6fazluhxxgws3fh03364thsjrkc3aw84dpj6vtchvshuzgqp4zdnsr8mvy 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u17sf73k4dp4x03mffw5x9yy6h8k7zuvaft7jfpc2rtgmsp6fazluhxxgws3fh03364thsjrkc3aw84dpj6vtchvshuzgqp4zdnsr8mvy", "start": 17, "end": 122}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "Спасибо за обед! Звони на +77750282013, если надо поделить счёт. 🙂", "entities": [{"type": "PHONE", "text": "+77750282013", "start": 26, "end": 38}]}
+{"lang": "ru", "text": "Отправь посылку на г. Шымкент, ул. бул. Бульварный, д. 77, кв. 165, спроси Светлана Петровна Савельева. 🙂", "entities": [{"type": "ADDRESS", "text": "г. Шымкент, ул. бул. Бульварный, д. 77, кв. 165", "start": 19, "end": 66}, {"type": "PERSON", "text": "Светлана Петровна Савельева", "start": 75, "end": 102}]}
+{"lang": "kk", "text": "Менің поштам dinara.sarsenbaev@yandex.kz, чекті сонда жібер. 🙂", "entities": [{"type": "EMAIL", "text": "dinara.sarsenbaev@yandex.kz", "start": 13, "end": 40}]}
+{"lang": "kk", "text": "Арман Бекетова төлемі оқулықтар үшін.", "entities": [{"type": "PERSON", "text": "Арман Бекетова", "start": 0, "end": 14}]}
+{"lang": "kk", "text": "ЖСН 790425062269, желтоқсан айына жалға төлем.", "entities": [{"type": "ID_NUMBER", "text": "790425062269", "start": 4, "end": 16}]}
+{"lang": "en", "text": "Payment from Steven Sanders for the textbooks.", "entities": [{"type": "PERSON", "text": "Steven Sanders", "start": 13, "end": 27}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "kk", "text": "Асқар Мұратқызы төлемі оқулықтар үшін.", "entities": [{"type": "PERSON", "text": "Асқар Мұратқызы", "start": 0, "end": 15}]}
+{"lang": "en", "text": "Payment from Linda Wilson for the textbooks.", "entities": [{"type": "PERSON", "text": "Linda Wilson", "start": 13, "end": 25}]}
+{"lang": "en", "text": "Refund to card 4517 8576 1854 4044, order 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "4517 8576 1854 4044", "start": 15, "end": 34}]}
+{"lang": "en", "text": "Send the parcel to 5512 Pope Glens Apt. 259, West Hayleymouth, DE 69827, ask for Victoria Brennan. 🙂", "entities": [{"type": "ADDRESS", "text": "5512 Pope Glens Apt. 259, West Hayleymouth, DE 69827", "start": 19, "end": 71}, {"type": "PERSON", "text": "Victoria Brennan", "start": 81, "end": 97}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "en", "text": "Birthday gift for Jason Riley, born 22.11.2000. Hope you like it! 🙂", "entities": [{"type": "PERSON", "text": "Jason Riley", "start": 18, "end": 29}, {"type": "DATE_OF_BIRTH", "text": "22.11.2000", "start": 36, "end": 46}]}
+{"lang": "kk", "text": "Қалған ақшаны zs1kllcr50zr54w4mk62rv2psk4dxgy7rku3susc80w8v2fdewzkm5yp03n0m8f8ex7hsjwrpt7tnw мекенжайына жібер", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs1kllcr50zr54w4mk62rv2psk4dxgy7rku3susc80w8v2fdewzkm5yp03n0m8f8ex7hsjwrpt7tnw", "start": 14, "end": 92}]}
+{"lang": "en", "text": "Please send the change to zs1gvfyn6hn6vd2npf4z6wt3yudc22hdsdwncfjnac8jtz3kjmmcky0umh2tq2z6mld40dcqj9zrjp 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "zs1gvfyn6hn6vd2npf4z6wt3yudc22hdsdwncfjnac8jtz3kjmmcky0umh2tq2z6mld40dcqj9zrjp", "start": 26, "end": 104}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Birthday gift for Stanley Moss, born 15.06.1985. Hope you like it! 🙂", "entities": [{"type": "PERSON", "text": "Stanley Moss", "start": 18, "end": 30}, {"type": "DATE_OF_BIRTH", "text": "15.06.1985", "start": 37, "end": 47}]}
+{"lang": "kk", "text": "ЖСН 960414222494, желтоқсан айына жалға төлем.", "entities": [{"type": "ID_NUMBER", "text": "960414222494", "start": 4, "end": 16}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "kk", "text": "Мадина Мұратқызы төлемі оқулықтар үшін.", "entities": [{"type": "PERSON", "text": "Мадина Мұратқызы", "start": 0, "end": 16}]}
+{"lang": "en", "text": "Hi Thomas Anderson, it's Jay Hodge. New number: +7 (777) 847 56 86, email cassandra_smith_phd@yandex.kz. 🙂", "entities": [{"type": "PERSON", "text": "Thomas Anderson", "start": 3, "end": 18}, {"type": "PERSON", "text": "Jay Hodge", "start": 25, "end": 34}, {"type": "PHONE", "text": "+7 (777) 847 56 86", "start": 48, "end": 66}, {"type": "EMAIL", "text": "cassandra_smith_phd@yandex.kz", "start": 74, "end": 103}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "en", "text": "Refund to card 4543109752113386, order 4821. 🙂", "entities": [{"type": "FINANCIAL", "text": "4543109752113386", "start": 15, "end": 31}]}
+{"lang": "en", "text": "Birthday gift for Karla May, born 13.04.1997. Hope you like it!", "entities": [{"type": "PERSON", "text": "Karla May", "start": 18, "end": 27}, {"type": "DATE_OF_BIRTH", "text": "13.04.1997", "start": 34, "end": 44}]}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "kk", "text": "Асқар Серікұлы үшін туған күн сыйы, туған күні 20.12.1995.", "entities": [{"type": "PERSON", "text": "Асқар Серікұлы", "start": 0, "end": 14}, {"type": "DATE_OF_BIRTH", "text": "20.12.1995", "start": 47, "end": 57}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "kk", "text": "Түскі асқа рақмет! Бөлісейік десең, +7 (701) 183 56 27 нөміріне қоңырау шал. 🙂", "entities": [{"type": "PHONE", "text": "+7 (701) 183 56 27", "start": 36, "end": 54}]}
+{"lang": "kk", "text": "Арман Ахметов үшін туған күн сыйы, туған күні 02.03.1994. 🙂", "entities": [{"type": "PERSON", "text": "Арман Ахметов", "start": 0, "end": 13}, {"type": "DATE_OF_BIRTH", "text": "02.03.1994", "start": 46, "end": 56}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "kk", "text": "Сәлемдемені Ақтөбе қ., Сәтбаев көшесі, 45 үй, 145 пәтер мекенжайына жібер, Айгерім Қайратқызы деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Ақтөбе қ., Сәтбаев көшесі, 45 үй, 145 пәтер", "start": 12, "end": 55}, {"type": "PERSON", "text": "Айгерім Қайратқызы", "start": 75, "end": 93}]}
+{"lang": "kk", "text": "Менің поштам zhanar.nurgalieva79@mail.ru, чекті сонда жібер.", "entities": [{"type": "EMAIL", "text": "zhanar.nurgalieva79@mail.ru", "start": 13, "end": 40}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "ru", "text": "Привет, это Нонна Романовна Евсеева. Новый номер: +7 747 953 01 20, почта d_yachkov.dementiy.antonovich38@gmail.com. 🙂", "entities": [{"type": "PERSON", "text": "Нонна Романовна Евсеева", "start": 12, "end": 35}, {"type": "PHONE", "text": "+7 747 953 01 20", "start": 50, "end": 66}, {"type": "EMAIL", "text": "d_yachkov.dementiy.antonovich38@gmail.com", "start": 74, "end": 115}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "ru", "text": "ИИН 960803617678, аренда за декабрь. 🙂", "entities": [{"type": "ID_NUMBER", "text": "960803617678", "start": 4, "end": 16}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "en", "text": "Hi Harold Freeman, it's Raymond Burch. New number: +7 702 660 64 78, email emily_king90@gmail.com. 🙂", "entities": [{"type": "PERSON", "text": "Harold Freeman", "start": 3, "end": 17}, {"type": "PERSON", "text": "Raymond Burch", "start": 24, "end": 37}, {"type": "PHONE", "text": "+7 702 660 64 78", "start": 51, "end": 67}, {"type": "EMAIL", "text": "emily_king90@gmail.com", "start": 75, "end": 97}]}
+{"lang": "kk", "text": "2026-114 шот төленді, рақмет!", "entities": []}
+{"lang": "en", "text": "Birthday gift for Tiffany Rogers, born 15.10.1966. Hope you like it!", "entities": [{"type": "PERSON", "text": "Tiffany Rogers", "start": 18, "end": 32}, {"type": "DATE_OF_BIRTH", "text": "15.10.1966", "start": 39, "end": 49}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "kk", "text": "Бауыржан Бекетова үшін туған күн сыйы, туған күні 17.07.1973.", "entities": [{"type": "PERSON", "text": "Бауыржан Бекетова", "start": 0, "end": 17}, {"type": "DATE_OF_BIRTH", "text": "17.07.1973", "start": 50, "end": 60}]}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "kk", "text": "Сәлемдемені Ақтөбе қ., Тәуелсіздік көшесі, 118 үй, 137 пәтер мекенжайына жібер, Бауыржан Бекетова деп сұра. 🙂", "entities": [{"type": "ADDRESS", "text": "Ақтөбе қ., Тәуелсіздік көшесі, 118 үй, 137 пәтер", "start": 12, "end": 60}, {"type": "PERSON", "text": "Бауыржан Бекетова", "start": 80, "end": 97}]}
+{"lang": "kk", "text": "Кофеге :) жұма күні 15:30-да кездесеміз", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "ru", "text": "Привет, это Воробьев Артем Филимонович. Новый номер: +7 (775) 874 59 49, почта doroninsvetozarfadeevich10@yandex.kz. 🙂", "entities": [{"type": "PERSON", "text": "Воробьев Артем Филимонович", "start": 12, "end": 38}, {"type": "PHONE", "text": "+7 (775) 874 59 49", "start": 53, "end": 71}, {"type": "EMAIL", "text": "doroninsvetozarfadeevich10@yandex.kz", "start": 79, "end": 115}]}
+{"lang": "kk", "text": "Сәлем, мен Динара Оспанов. Жаңа нөмірім +7 (707) 897 40 46, пошта daniyarmuratqyzy@inbox.ru.", "entities": [{"type": "PERSON", "text": "Динара Оспанов", "start": 11, "end": 25}, {"type": "PHONE", "text": "+7 (707) 897 40 46", "start": 40, "end": 58}, {"type": "EMAIL", "text": "daniyarmuratqyzy@inbox.ru", "start": 66, "end": 91}]}
+{"lang": "ru", "text": "Привет, это Беляева Надежда Евгеньевна. Новый номер: +77477070831, почта allaeduardovnatikhonova46@yandex.kz.", "entities": [{"type": "PERSON", "text": "Беляева Надежда Евгеньевна", "start": 12, "end": 38}, {"type": "PHONE", "text": "+77477070831", "start": 53, "end": 65}, {"type": "EMAIL", "text": "allaeduardovnatikhonova46@yandex.kz", "start": 73, "end": 108}]}
+{"lang": "en", "text": "Donation for the club, 25 ZEC total this month.", "entities": []}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "kk", "text": "Қалған ақшаны u1yulmwrpynfjqwhca277ea4eras5fqtlekvm57ypy78w49c7eudepzmuxkmvh4x4egwnc4qta0796a2q9f6zpjpueqsd7fr48tnvjeqrgq3a0s3n79mp7wkjufdpynmj59vqwqp мекенжайына жібер 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u1yulmwrpynfjqwhca277ea4eras5fqtlekvm57ypy78w49c7eudepzmuxkmvh4x4egwnc4qta0796a2q9f6zpjpueqsd7fr48tnvjeqrgq3a0s3n79mp7wkjufdpynmj59vqwqp", "start": 14, "end": 150}]}
+{"lang": "ru", "text": "Спасибо за обед! Звони на +7 702 629 37 05, если надо поделить счёт.", "entities": [{"type": "PHONE", "text": "+7 702 629 37 05", "start": 26, "end": 42}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "kk", "text": "Қалған ақшаны u1mc0vk235kvyv8fr6ndjced8qd0l3dpx2a69xena08djt0fqrhgdd77wk8vxgp30sdgj5r6076vts68l6z74tlr2cp59a7ampx32d4etcagxvqy8gm7w4qp9vkun мекенжайына жібер 🙂", "entities": [{"type": "CRYPTO_ADDRESS", "text": "u1mc0vk235kvyv8fr6ndjced8qd0l3dpx2a69xena08djt0fqrhgdd77wk8vxgp30sdgj5r6076vts68l6z74tlr2cp59a7ampx32d4etcagxvqy8gm7w4qp9vkun", "start": 14, "end": 139}]}
+{"lang": "en", "text": "Coffee money :) see you at 15:30 on Friday", "entities": []}
+{"lang": "ru", "text": "Моя почта ustinov.petr.germanovich3@yandex.kz, пришли чек туда. 🙂", "entities": [{"type": "EMAIL", "text": "ustinov.petr.germanovich3@yandex.kz", "start": 10, "end": 45}]}
+{"lang": "en", "text": "Invoice 2026-114 paid, thanks!", "entities": []}
+{"lang": "ru", "text": "Подарок на день рождения для Попов Александр Богданович, 19.03.1986 г.р. 🙂", "entities": [{"type": "PERSON", "text": "Попов Александр Богданович", "start": 29, "end": 55}, {"type": "DATE_OF_BIRTH", "text": "19.03.1986", "start": 57, "end": 67}]}
+{"lang": "ru", "text": "Взнос в клуб, в этом месяце всего 25 ZEC.", "entities": []}
+{"lang": "en", "text": "My email is catherine.wong56@gmail.com, send the receipt there please.", "entities": [{"type": "EMAIL", "text": "catherine.wong56@gmail.com", "start": 12, "end": 38}]}
+{"lang": "kk", "text": "Ернар Жақсыбеков төлемі оқулықтар үшін. 🙂", "entities": [{"type": "PERSON", "text": "Ернар Жақсыбеков", "start": 0, "end": 16}]}
+{"lang": "kk", "text": "Данияр Оспанов төлемі оқулықтар үшін. 🙂", "entities": [{"type": "PERSON", "text": "Данияр Оспанов", "start": 0, "end": 14}]}
+{"lang": "kk", "text": "Менің поштам arman_muratqyzy@mail.ru, чекті сонда жібер. 🙂", "entities": [{"type": "EMAIL", "text": "arman_muratqyzy@mail.ru", "start": 13, "end": 36}]}
+{"lang": "ru", "text": "Счёт 2026-114 оплачен, спасибо!", "entities": []}
+{"lang": "kk", "text": "Клубқа жарна, осы айда барлығы 25 ZEC.", "entities": []}
+{"lang": "ru", "text": "На кофе :) увидимся в пятницу в 15:30", "entities": []}
+{"lang": "ru", "text": "Оплата от Наталья Рудольфовна Игнатова за учебники.", "entities": [{"type": "PERSON", "text": "Наталья Рудольфовна Игнатова", "start": 10, "end": 38}]}
